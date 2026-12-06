@@ -1,0 +1,6 @@
+# .github/metadata.yaml
+description: "Shared namespace for ITU-T Recommendations of series H (audiovisual and multimedia systems)."
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
