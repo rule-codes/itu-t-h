@@ -3,4 +3,4 @@ description: "Shared namespace for ITU-T Recommendations of series H (audiovisua
 homepage: "https://rule.codes"
 readme:
   family: E
-layer: standards
+class: standard
