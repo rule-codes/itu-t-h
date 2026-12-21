@@ -4,6 +4,13 @@ Shared namespace for ITU-T Recommendations of series H (audiovisual and multimed
 
 Class: standard.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/itu-t-h", branch: "main")`
+- `.product(name: "ITU T H", package: "itu-t-h")`
+
 ## Products
 
 - `ITU T H` (library)
