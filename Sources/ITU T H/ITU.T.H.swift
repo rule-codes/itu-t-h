@@ -1,5 +1,5 @@
 public import ITU_T
 
 extension ITU.T {
-    @frozen public enum H {}
+    public enum H {}
 }
